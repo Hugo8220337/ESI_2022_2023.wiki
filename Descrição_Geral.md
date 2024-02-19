@@ -1,3 +1,27 @@
-Um sistema de gestão de funcionários é um software projetado para ajudar as empresas a gerirseus funcionários de maneira mais eficiente. Esse tipo de sistema geralmente inclui recursos como armazenamento de informações dos funcionários, registro de horas trabalhadas, controle de férias e licenças, gerenciamento de desempenho e acompanhamento de benefícios. O sistema pode ser usado por gerentes de RH e outros funcionários responsáveis pela gestão de pessoas dentro da organização. Com um sistema de gestão de funcionários eficaz, as empresas podem reduzir a carga de trabalho administrativo, aumentar a eficiência e garantir o cumprimento de normas trabalhistas e regulamentações governamentais.
+Com o intuito de criar uma situação que se aproxima a um cenário real, para ir de encontro ao trabalho da cadeira de engenharia de software I, da ESTG, o grupo decidiu atuar como uma pequena firma que oferece e realiza a manutenção de uma plataforma destinada à gestão de empregados. A essa empresa demos o nome fictício Sevilla, inspirado pela cidade espanhola.
 
-<span dir="">Com a crescente importância da gestão de funcionários para o sucesso de uma empresa</span>, decidimos criar para este trabalho emempresa fictícia _Sevilla_, uma pequena empresa que vende um sistema de gestão de funcionários que visa <span dir="">ajudar outras empresas a geregerir os seus recursos humanos de maneira mais eficiente e eficaz.</span>
+O produto principal da empresa centra-se à volta do software que está a ser apresentado, e a mesma depende do seu sucesso, portanto o grupo tenta projetar o planeamento do mesmo da maneira mais realística, comercializada e bem estruturada possível. O produto oferecido pela empresa tem como objetivos melhorar a eficiência e reduzir os custos e desperdícios de tempo em várias áreas como recursos humanos, interações com funcionários que apenas poderiam acontecer em pessoa caso a aplicação não existisse. Para tal, o software inclui recursos destinados a:
+
+
+* Armazenar dados dos funcionários;
+
+
+* Armazenar dados sobre despesas;
+
+
+* Armazenar dados relativos a interações entre o empregado e os recursos humanos;
+
+
+* Disponibilizar várias pontes, entre os recursos humanos e os empregados, que simplifiquem o trabalho administrativo;
+
+
+* Disponibilizar aos funcionários uma interface que torna simples e rápida qualquer pedido que este possa ter em contexto de trabalho;
+
+
+* Permitir à empresa a rápida recolha de dados relevantes através de uma base de dados ou a criação e envio de formulários a qualquer empregado;
+
+
+* Diminuir a carga de trabalho administrativa;
+
+
+* Garantir o cumprimento das leis de trabalho através da despersonalização de várias interações;
