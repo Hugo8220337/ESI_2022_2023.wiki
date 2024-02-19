@@ -14,8 +14,10 @@ Nesta secção ficam guardados os mockups para a nossa proposta de sistema para 
 ## **Company Website**
 <details>
   <summary>Sevilla</summary>
-![Frame_1_situation_2](uploads/fca16e51fe4677d434e50f161de015a1/Frame_1_situation_2.png)
-![Frame_2_situation_2](uploads/a6d572e2467c30328acf7c7e5b768553/Frame_2_situation_2.png)
+
+![Frame_1_situation_2](https://github.com/Hugo8220337/ESI_2022_2023/assets/148533705/415b8a5e-4209-425e-8dee-81a1bd19adfe)
+
+![Frame_2_situation_2](https://github.com/Hugo8220337/ESI_2022_2023/assets/148533705/f02f0420-f42d-44fe-b93b-123cba6276e4)
 
 </details>
 
@@ -24,9 +26,12 @@ Nesta secção ficam guardados os mockups para a nossa proposta de sistema para 
 <details>
   <summary>Recursos humanos app</summary>
 
-![HR_REQUEST_MANAGEMENT](uploads/5d762b69cf97a75b442cd421cf7f2c6f/HR_REQUEST_MANAGEMENT.png)
-![HR_DOCUMENTS](uploads/23d970f3b516962fbf53eb4eb3000df6/HR_DOCUMENTS.png)
-![HR_SALARY_REPORTS](uploads/29707c427c6d7d8fd3f75af78c11dee7/HR_SALARY_REPORTS.png)
+![HR_REQUEST_MANAGEMENT](https://github.com/Hugo8220337/ESI_2022_2023/assets/148533705/19a0a579-d05a-4e82-ad3f-42b70d3cad67)
+
+![HR_DOCUMENTS](https://github.com/Hugo8220337/ESI_2022_2023/assets/148533705/0f29e2d0-91de-44ab-8e5b-8bfd8305d30b)
+
+![HR_SALARY_REPORTS](https://github.com/Hugo8220337/ESI_2022_2023/assets/148533705/01e48043-aef2-414e-b35b-fdd65574234d)
+
 
 </details>
 
@@ -36,19 +41,28 @@ Nesta secção ficam guardados os mockups para a nossa proposta de sistema para 
 ## **Login Screen**
 <details>
   <summary>light mode</summary>
-![Desktop_-_2__1_](uploads/1ee03e4fcd8e3a23aa2e4c69d3342f3d/Desktop_-_2__1_.png)
+
+![Desktop_-_2__1_](https://github.com/Hugo8220337/ESI_2022_2023/assets/148533705/c3540563-18b5-41e6-b6ec-d40b2d93090e)
+
+
 </details>
 
 <details>
   <summary>Dark mode</summary>
-![Desktop_-_15](uploads/77135d7b0400090b6fc71b31cd2118a3/Desktop_-_15.png)
+
+![Desktop_-_15](https://github.com/Hugo8220337/ESI_2022_2023/assets/148533705/d69dd6f0-4d7a-4c5b-ab31-cba435bc4d90)
+
+
 </details>
 
 
 ## **Employee Profile**
 <details>
   <summary>light mode</summary>
-![EMPLOYEE_START](uploads/96c5aec62e979c35be2fd3536915f54d/EMPLOYEE_START.png)
+
+![EMPLOYEE_START](https://github.com/Hugo8220337/ESI_2022_2023/assets/148533705/0afeb9ec-0447-45ff-b683-c0189863d8e6)
+
+
 </details>
 
 
@@ -57,28 +71,39 @@ Nesta secção ficam guardados os mockups para a nossa proposta de sistema para 
 <details>
   <summary>light mode</summary>
 
-![EMPLOYEE_DOCUMENTS](uploads/c5d752112cb84d0db3dddffb652e8d8f/EMPLOYEE_DOCUMENTS.png)
+![EMPLOYEE_DOCUMENTS](https://github.com/Hugo8220337/ESI_2022_2023/assets/148533705/a3e8795a-e62b-435b-98a5-eebcce137adb)
+
+
 </details>
 
 
 ## **Requests**
 <details>
   <summary>light mode</summary>
-![EMPLOYEE_REQUESTS](uploads/ee8f929684dc468df8932709cbaf1e56/EMPLOYEE_REQUESTS.png)
+
+![EMPLOYEE_REQUESTS](https://github.com/Hugo8220337/ESI_2022_2023/assets/148533705/f32ed371-5be1-422a-bd61-14fe31e7bede)
+
+
 </details>
 
 
 ## **On Boarding**
 <details>
   <summary>light mode</summary>
-![EMPLOYEE_ON_BOARDING](uploads/e44060ca90161d94eb493d92f7bb6bf4/EMPLOYEE_ON_BOARDING.png)
+
+![EMPLOYEE_ON_BOARDING](https://github.com/Hugo8220337/ESI_2022_2023/assets/148533705/5cd4de3c-0d07-4df7-ae09-0d738f9ef000)
+
+
 </details>
 
 
 ## **Salary Reports**
 <details>
   <summary>light mode</summary>
-![EMPLOYEE_SALARY_REPORTS](uploads/809c0191bcdebac58737cde580e50d11/EMPLOYEE_SALARY_REPORTS.png)
+
+![EMPLOYEE_SALARY_REPORTS](https://github.com/Hugo8220337/ESI_2022_2023/assets/148533705/d04192f4-89fc-4fd7-b736-a6b8ae83b77a)
+
+
 </details>
 
 
